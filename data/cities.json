@@ -1,0 +1,88 @@
+{
+  "cities": [
+    {
+      "cityName": "Madrid",
+      "country": "Spain",
+      "emoji": "🇪🇸",
+      "date": "2027-07-15T08:22:53.976Z",
+      "notes": "",
+      "position": {
+        "lat": 40.46635901755316,
+        "lng": -3.7133789062500004
+      },
+      "id": "17806751"
+    },
+    {
+      "cityName": "Berlin",
+      "country": "Germany",
+      "emoji": "🇩🇪",
+      "date": "2027-02-12T09:24:11.863Z",
+      "notes": "Amazing 😃",
+      "position": {
+        "lat": 52.53586782505711,
+        "lng": 13.376933665713324
+      },
+      "id": "98443197"
+    },
+    {
+      "cityName": "Nijar",
+      "country": "Spain",
+      "emoji": "🇪🇸",
+      "date": "2023-04-03T07:47:59.202Z",
+      "notes": "",
+      "position": {
+        "lat": "36.967508314568164",
+        "lng": "-2.13128394200588"
+      },
+      "id": "98443198"
+    },
+    {
+      "id": "98de",
+      "cityName": "Jemeppe-sur-Sambre",
+      "country": "Belgium",
+      "emoji": "🇧🇪",
+      "date": "2025-11-30T12:32:30.000Z",
+      "notes": "",
+      "position": {
+        "lat": "50.48338972416218",
+        "lng": "4.658203125000001"
+      }
+    },
+    {
+      "id": "8811",
+      "cityName": "Gourma Rharous",
+      "country": "Mali",
+      "emoji": "🇲🇱",
+      "date": "2025-12-06T13:08:29.619Z",
+      "notes": "",
+      "position": {
+        "lat": "15.944617915110262",
+        "lng": "-2.0214843750000004"
+      }
+    },
+    {
+      "id": "bcc8",
+      "cityName": "mar da Palha",
+      "country": "Portugal",
+      "emoji": "🇵🇹",
+      "date": "2025-12-06T13:51:01.383Z",
+      "notes": "",
+      "position": {
+        "lat": "38.71087160133362",
+        "lng": "-9.121398925781252"
+      }
+    },
+    {
+      "id": "3dc5",
+      "cityName": "Rahat",
+      "country": "Israel",
+      "emoji": "🇮🇱",
+      "date": "2025-12-09T11:40:10.550Z",
+      "notes": "",
+      "position": {
+        "lat": "31.392064591313815",
+        "lng": "34.75524902343751"
+      }
+    }
+  ]
+}
